@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "799740566901",
+    "project_id": "control-luminaria-iot",
+    "storage_bucket": "control-luminaria-iot.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:799740566901:android:579deca98f08121137473c",
+        "android_client_info": {
+          "package_name": "com.example.controlluminariaiot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAK34ZUawte-1hnuX58cY2cu6T1YbMmuy4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:799740566901:android:0cd191ad50f31f5137473c",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAK34ZUawte-1hnuX58cY2cu6T1YbMmuy4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
